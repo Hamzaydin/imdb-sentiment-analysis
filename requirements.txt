@@ -1,0 +1,15 @@
+jupyterlab
+pandas
+scikit-learn
+xgboost
+tensorflow
+torch
+transformers
+datasets
+accelerate
+sentencepiece
+nltk
+contractions
+seaborn
+matplotlib
+deep-translator

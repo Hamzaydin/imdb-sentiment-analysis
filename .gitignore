@@ -1,0 +1,4 @@
+.env\n.venv/\n__pycache__/\n.ipynb_checkpoints/\n# 66 MB, download it from Kaggle
+IMDB Dataset.csv
+results*/
+logs*/
